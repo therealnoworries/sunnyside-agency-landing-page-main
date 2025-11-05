@@ -9,7 +9,7 @@ main {
 }
 
 .hero-section {
-	border: 2px solid red;
+	/* border: 2px solid red; */
 	height: 90vh;
 	background-image: url('./images/desktop/image-header.jpg');
 	background-size: cover;
